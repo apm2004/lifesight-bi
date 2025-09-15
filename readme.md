@@ -11,7 +11,7 @@ The interactive dashboard is hosted on Google Looker Studio.
 ---
 ## 📊 Dashboard Preview
 
-![Dashboard Preview](\assets\Screenshot 2025-09-15 063452.png)
+![Dashboard Preview](assets/Screenshot 2025-09-15 063452.png)
 
 ---
 ## 🎯 Project Objective
