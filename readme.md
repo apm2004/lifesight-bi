@@ -6,12 +6,12 @@ This repository contains the source data and documentation for a business intell
 
 The interactive dashboard is hosted on Google Looker Studio.
 
-**[➡️ View the Live Dashboard Here]([https://lookerstudio.google.com/reporting/1d932271-fbbf-4d6a-9ee6-3090088a04f5])**
+**[➡️ View the Live Dashboard Here](https://lookerstudio.google.com/reporting/1d932271-fbbf-4d6a-9ee6-3090088a04f5)**
 
 ---
 ## 📊 Dashboard Preview
 
-![Dashboard Preview](/assets/Screenshot 2025-09-15 063452.png)
+![Dashboard Preview](\assets\Screenshot 2025-09-15 063452.png)
 
 ---
 ## 🎯 Project Objective
